@@ -24,7 +24,7 @@ def limpiar_texto(texto: str) -> str:
 def cargar_modelo(ruta_modelo: str = "modelo_sentimientos.joblib"):
     return joblib.load(ruta_modelo)
 
-st.title("Analizador de Sentimientos de Reseñas")
+st.title("Analizador de Sentimientos de Reseñas, Eduin Zelaya UNAH-CURC")
 st.write(
     "Ingresa una reseña o comentario de producto para clasificar su sentimiento "
     "en **Positivo**, **Neutral** o **Negativo**."
